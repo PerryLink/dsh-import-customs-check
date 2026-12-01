@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-import-customs-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-import-customs-check-hero-en-light.webp" width="100%" alt="dsh-import-customs-check: à esquerda o nome do plugin e duas linhas de valor; à direita os quatro documentos de importação (fatura 9/9, lista de embalagem 5/9, conhecimento de embarque 5/9, declaração aduaneira 9/9) alimentam a comparação de 9 campos: o peso bruto é 2450.50 na declaração e 2450.00 nos outros três; abaixo, 11 dos 12 elementos da declaração estão presentes e falta o porto de embarque; a linha de exportação CSV fecha o cartão">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-hero-en-light.webp" width="100%" alt="dsh-import-customs-check: à esquerda o nome do plugin e duas linhas de valor; à direita os quatro documentos de importação (fatura 9/9, lista de embalagem 5/9, conhecimento de embarque 5/9, declaração aduaneira 9/9) alimentam a comparação de 9 campos: o peso bruto é 2450.50 na declaração e 2450.00 nos outros três; abaixo, 11 dos 12 elementos da declaração estão presentes e falta o porto de embarque; a linha de exportação CSV fecha o cartão">
 </picture>
 
 # dsh-import-customs-check
@@ -42,8 +42,8 @@ Em uma frase: lê o JSON de quatro documentos de um embarque de importação (fa
 - **Não encaixa:** PDF, digitalizações, imagens ou Excel como entrada direta (aqui não há OCR; prepare o JSON primeiro); conciliação de itens por SKU/quantidade/preço unitário; decisões de classificação, regras de origem, valor aduaneiro ou licenças; substituir um despachante, a autoridade aduaneira ou um advogado; vários embarques em um único arquivo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-import-customs-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-import-customs-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-import-customs-check: à esquerda um cartão alto de import-set.json com os quatro documentos e a sua cobertura (fatura 9/9, lista de embalagem 5/9, conhecimento de embarque 5/9, declaração 9/9; somente leitura, até 5 MB), distribuído por um barramento em dois canais que nunca se misturam. A é o placar de consistência: primeiro normaliza (maiúsculas, espaços, vírgulas, HS sem pontos nem hífenes, 0,001 kg e 0,01 half-up) e cada um dos 9 campos cai num de quatro estados; o exemplo dá 8 consistentes e 1 divergência (peso bruto 2450.50 na declaração contra 2450.00 três vezes), portanto pass=false e strict lançaria E_IMPORT_FIELD_MISMATCH. B é a faixa de 12 casas da declaração: 11 presentes, falta o porto de embarque, complete=false, e isto nunca muda pass. Só A chega a import_export, que grava o CSV de 9 linhas e o sha256 em $DSH_HOME/dsh-import-customs-check/exports/">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-import-customs-check: à esquerda um cartão alto de import-set.json com os quatro documentos e a sua cobertura (fatura 9/9, lista de embalagem 5/9, conhecimento de embarque 5/9, declaração 9/9; somente leitura, até 5 MB), distribuído por um barramento em dois canais que nunca se misturam. A é o placar de consistência: primeiro normaliza (maiúsculas, espaços, vírgulas, HS sem pontos nem hífenes, 0,001 kg e 0,01 half-up) e cada um dos 9 campos cai num de quatro estados; o exemplo dá 8 consistentes e 1 divergência (peso bruto 2450.50 na declaração contra 2450.00 três vezes), portanto pass=false e strict lançaria E_IMPORT_FIELD_MISMATCH. B é a faixa de 12 casas da declaração: 11 presentes, falta o porto de embarque, complete=false, e isto nunca muda pass. Só A chega a import_export, que grava o CSV de 9 linhas e o sha256 em $DSH_HOME/dsh-import-customs-check/exports/">
 </picture>
 
 ## Instalação em três passos
@@ -157,9 +157,9 @@ Reproduza o exemplo incluído e compare com o arquivo dourado:
 node samples/quickstart/run.mjs --check
 ```
 
-![Saída real no terminal do quickstart do dsh-import-customs-check](docs/assets/quickstart.png)
+![Saída real no terminal do quickstart do dsh-import-customs-check](https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/quickstart.png)
 
-![Saída real no terminal do quickstart do dsh-import-customs-check](docs/assets/dsh-import-customs-check-demo.gif)
+![Saída real no terminal do quickstart do dsh-import-customs-check](https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-demo.gif)
 
 *A versão animada da mesma execução.*
 

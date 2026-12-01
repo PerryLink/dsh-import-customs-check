@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-import-customs-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-import-customs-check-hero-en-light.webp" width="100%" alt="dsh-import-customs-check: बाईं ओर प्लगइन का नाम और दो मूल्य-पंक्तियाँ; दाईं ओर चार आयात दस्तावेज़ (इनवॉइस 9/9, पैकिंग लिस्ट 5/9, बिल ऑफ़ लेडिंग 5/9, कस्टम्स डिक्लेरेशन 9/9) 9 फ़ील्ड की तुलना में जाते हैं — सकल वज़न डिक्लेरेशन पर 2450.50 और बाकी तीन पर 2450.00 है; नीचे डिक्लेरेशन के 12 में से 11 तत्व मौजूद हैं और पोर्ट ऑफ़ लोडिंग छूटा है; अंत में CSV निर्यात पंक्ति">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-hero-en-light.webp" width="100%" alt="dsh-import-customs-check: बाईं ओर प्लगइन का नाम और दो मूल्य-पंक्तियाँ; दाईं ओर चार आयात दस्तावेज़ (इनवॉइस 9/9, पैकिंग लिस्ट 5/9, बिल ऑफ़ लेडिंग 5/9, कस्टम्स डिक्लेरेशन 9/9) 9 फ़ील्ड की तुलना में जाते हैं — सकल वज़न डिक्लेरेशन पर 2450.50 और बाकी तीन पर 2450.00 है; नीचे डिक्लेरेशन के 12 में से 11 तत्व मौजूद हैं और पोर्ट ऑफ़ लोडिंग छूटा है; अंत में CSV निर्यात पंक्ति">
 </picture>
 
 # dsh-import-customs-check
@@ -42,8 +42,8 @@ dsh plugin --profile <profile> add dsh-import-customs-check
 - **अनुपयुक्त:** PDF, स्कैन, चित्र या Excel सीधे इनपुट के रूप में (यहाँ OCR नहीं है; पहले JSON तैयार करें); लाइन-आइटम SKU/मात्रा/इकाई-मूल्य मिलान; वर्गीकरण निर्णय, मूल नियम, सीमा शुल्क मूल्य या लाइसेंस निर्णय; ब्रोकर, सीमा शुल्क प्राधिकरण या वकील का विकल्प; एक फ़ाइल में कई शिपमेंट।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-import-customs-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-import-customs-check-flow-v5-light.svg" width="100%" alt="dsh-import-customs-check की संरचना: बाईं ओर ऊँचा import-set.json कार्ड चारों दस्तावेज़ों और उनकी फ़ील्ड कवरेज के साथ (इनवॉइस 9/9, पैकिंग लिस्ट 5/9, बिल ऑफ़ लेडिंग 5/9, कस्टम्स डिक्लेरेशन 9/9; केवल पढ़ने योग्य, 5 MB तक), जो एक बस से दो ऐसे चैनलों में बँटता है जो कभी नहीं मिलते। A स्थिरता का स्कोरबोर्ड है: पहले सामान्यीकरण (अपरकेस, स्पेस, कॉमा, HS से बिंदु/हाइफ़न हटाना, 0.001 kg और 0.01 half-up), फिर 9 में से हर फ़ील्ड चार में से एक स्थिति में जाता है; नमूने में 8 consistent और 1 mismatch है (डिक्लेरेशन पर सकल वज़न 2450.50, बाकी तीन पर 2450.00), इसलिए pass=false और strict E_IMPORT_FIELD_MISMATCH देगा। B डिक्लेरेशन की 12-खाने की पट्टी है: 11 मौजूद, पोर्ट ऑफ़ लोडिंग छूटा, complete=false, और यह pass को कभी नहीं बदलता। केवल A import_export तक पहुँचता है, जो 9 पंक्तियों की CSV और sha256 $DSH_HOME/dsh-import-customs-check/exports/ में लिखता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-flow-v5-light.svg" width="100%" alt="dsh-import-customs-check की संरचना: बाईं ओर ऊँचा import-set.json कार्ड चारों दस्तावेज़ों और उनकी फ़ील्ड कवरेज के साथ (इनवॉइस 9/9, पैकिंग लिस्ट 5/9, बिल ऑफ़ लेडिंग 5/9, कस्टम्स डिक्लेरेशन 9/9; केवल पढ़ने योग्य, 5 MB तक), जो एक बस से दो ऐसे चैनलों में बँटता है जो कभी नहीं मिलते। A स्थिरता का स्कोरबोर्ड है: पहले सामान्यीकरण (अपरकेस, स्पेस, कॉमा, HS से बिंदु/हाइफ़न हटाना, 0.001 kg और 0.01 half-up), फिर 9 में से हर फ़ील्ड चार में से एक स्थिति में जाता है; नमूने में 8 consistent और 1 mismatch है (डिक्लेरेशन पर सकल वज़न 2450.50, बाकी तीन पर 2450.00), इसलिए pass=false और strict E_IMPORT_FIELD_MISMATCH देगा। B डिक्लेरेशन की 12-खाने की पट्टी है: 11 मौजूद, पोर्ट ऑफ़ लोडिंग छूटा, complete=false, और यह pass को कभी नहीं बदलता। केवल A import_export तक पहुँचता है, जो 9 पंक्तियों की CSV और sha256 $DSH_HOME/dsh-import-customs-check/exports/ में लिखता है">
 </picture>
 
 ## तीन चरणों में शुरुआत
@@ -157,9 +157,9 @@ gross_weight_kg / 毛重
 node samples/quickstart/run.mjs --check
 ```
 
-![dsh-import-customs-check quickstart का वास्तविक टर्मिनल आउटपुट](docs/assets/quickstart.png)
+![dsh-import-customs-check quickstart का वास्तविक टर्मिनल आउटपुट](https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/quickstart.png)
 
-![dsh-import-customs-check quickstart का वास्तविक टर्मिनल आउटपुट](docs/assets/dsh-import-customs-check-demo.gif)
+![dsh-import-customs-check quickstart का वास्तविक टर्मिनल आउटपुट](https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-demo.gif)
 
 *उसी असली रन का एनिमेटेड संस्करण।*
 

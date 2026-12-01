@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-import-customs-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-import-customs-check-hero-zh-light.webp" width="100%" alt="dsh-import-customs-check 配图：左列是插件名与两行价值句；右侧是四份进口单证（发票 9/9、装箱单 5/9、提单 5/9、报关单 9/9），汇入 9 个字段的对照——毛重在报关单上是 2450.50，其余三份是 2450.00；下方报关单 12 项要素只有 11 项，装货港缺；最后是 CSV 导出行">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-hero-zh-light.webp" width="100%" alt="dsh-import-customs-check 配图：左列是插件名与两行价值句；右侧是四份进口单证（发票 9/9、装箱单 5/9、提单 5/9、报关单 9/9），汇入 9 个字段的对照——毛重在报关单上是 2450.50，其余三份是 2450.00；下方报关单 12 项要素只有 11 项，装货港缺；最后是 CSV 导出行">
 </picture>
 
 # dsh-import-customs-check
@@ -42,8 +42,8 @@ dsh plugin --profile <profile> add dsh-import-customs-check
 - **不适合**：PDF、扫描件、图片或 Excel 直接输入（本包不做 OCR，请先人工整理成 JSON）；商品行级别的 SKU / 数量 / 单价核对；归类裁定、原产地规则、完税价格或监管证件判断；替代报关行、海关或律师的合规意见；多票货物混在一个文件里。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-import-customs-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-import-customs-check-flow-v5-light.svg" width="100%" alt="dsh-import-customs-check 结构图：左侧是高高的 import-set.json 单证集，列出四份单证的字段覆盖（发票 9/9、装箱单 5/9、提单 5/9、报关单 9/9，只读、≤5 MB），经一条总线分给两条互不混用的通道。A 是一致性记分台：先规范化（转大写、合并/去空格、去逗号、HS 去点/连字符、0.001 kg 与 0.01 half-up），9 个字段各落四态之一；样例 8 一致、1 不一致（报关单毛重 2450.50 对其余三份 2450.00），所以 pass=false，strict 会抛 E_IMPORT_FIELD_MISMATCH。B 是报关单 12 格要素条：11 项在、装货港缺，complete=false，且不影响 pass。只有 A 通向 import_export，按 9 行 CSV 加 sha256 写到 $DSH_HOME/dsh-import-customs-check/exports/">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-flow-v5-light.svg" width="100%" alt="dsh-import-customs-check 结构图：左侧是高高的 import-set.json 单证集，列出四份单证的字段覆盖（发票 9/9、装箱单 5/9、提单 5/9、报关单 9/9，只读、≤5 MB），经一条总线分给两条互不混用的通道。A 是一致性记分台：先规范化（转大写、合并/去空格、去逗号、HS 去点/连字符、0.001 kg 与 0.01 half-up），9 个字段各落四态之一；样例 8 一致、1 不一致（报关单毛重 2450.50 对其余三份 2450.00），所以 pass=false，strict 会抛 E_IMPORT_FIELD_MISMATCH。B 是报关单 12 格要素条：11 项在、装货港缺，complete=false，且不影响 pass。只有 A 通向 import_export，按 9 行 CSV 加 sha256 写到 $DSH_HOME/dsh-import-customs-check/exports/">
 </picture>
 
 ## 三步上手
@@ -148,9 +148,9 @@ dsh plugin --profile <profile> add dsh-import-customs-check
 node samples/quickstart/run.mjs --check
 ```
 
-![dsh-import-customs-check quickstart 真实运行输出](docs/assets/quickstart.png)
+![dsh-import-customs-check quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/quickstart.png)
 
-![dsh-import-customs-check quickstart 真实运行输出](docs/assets/dsh-import-customs-check-demo.gif)
+![dsh-import-customs-check quickstart 真实运行输出](https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-demo.gif)
 
 *同一段真实运行的动图版本。*
 
