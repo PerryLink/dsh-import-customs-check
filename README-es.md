@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-hero-en-light.webp" width="100%" alt="dsh-import-customs-check: a la izquierda el nombre del plugin y dos líneas de valor; a la derecha los cuatro documentos de importación (factura 9/9, lista de empaque 5/9, conocimiento de embarque 5/9, declaración de aduana 9/9) alimentan la comparación de 9 campos: el peso bruto es 2450.50 en la declaración y 2450.00 en los otros tres; debajo, 11 de los 12 elementos de la declaración están presentes y falta el puerto de carga; cierra la tarjeta la línea de exportación CSV">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de dsh-import-customs-check: la llamada import_check expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de salida real">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>import_check</code> — la ruta absoluta del conjunto de documentos sintético como entrada y el resumen real de consistencia de campos que devolvió la herramienta como salida («Import check SHP-2026-0618: 8 consistent, 1 mismatch (gross_weight_kg), pass=false»); el mismo turno incluye también las llamadas reales a <code>import_elements</code> e <code>import_export</code>. La sesión es un fixture construido a partir de las salidas reales de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-import-customs-check
 
@@ -351,7 +350,9 @@ node --test test/*.test.mjs
 node scripts/gate.mjs
 ```
 
-Versión actual `0.2.1`; 59 pruebas pasan (`node --test test/*.test.mjs`). Puerta de publicación: `node scripts/gate.mjs` (lint de metadatos + todas las filas públicas de aceptación + los tres códigos de error estables ejercitados). Las imágenes del README se generan con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py): las bandas hero con Pillow (zh / en × claro / oscuro, cuatro archivos) y el diagrama de estructura como SVG escrito a mano (claro y oscuro), y se pueden volver a ejecutar con `python scripts/gen-readme-assets.py`; el diagrama de flujo de una sola piel se conserva en `docs/assets/` para enlaces externos, mientras que los README solo referencian el nuevo juego de hero y el par flow-v5. `docs/assets/quickstart.png` es una captura real, conservada junto con `docs/assets/quickstart.log`.
+El hero del README es ahora una **captura real de la tarjeta de resultado de la herramienta**, `docs/assets/dsh-import-customs-check-tool-card-2026-12-13.png`: la salida real de la herramienta sobre la muestra incluida en `samples/quickstart` se convirtió con `make-session.mjs` en una sesión fixture v4 validada por el host, la renderizó la interfaz web de DSH v0.3.0-rc.1 en un `DSH_HOME` aislado y se capturó con Playwright (2026-12-13; tubería de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Los banners hero antiguos generados, el diagrama de flujo y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
+
+Versión actual `0.2.10`; 59 pruebas pasan (`node --test test/*.test.mjs`). Puerta de publicación: `node scripts/gate.mjs` (lint de metadatos + todas las filas públicas de aceptación + los tres códigos de error estables ejercitados). Las imágenes del README se generan con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py): las bandas hero con Pillow (zh / en × claro / oscuro, cuatro archivos) y el diagrama de estructura como SVG escrito a mano (claro y oscuro), y se pueden volver a ejecutar con `python scripts/gen-readme-assets.py`; el diagrama de flujo de una sola piel se conserva en `docs/assets/` para enlaces externos, mientras que los README solo referencian el nuevo juego de hero y el par flow-v5. `docs/assets/quickstart.png` es una captura real, conservada junto con `docs/assets/quickstart.log`.
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `import`, `customs`, `trade-compliance`, `document-check`, `packing-list`, `bill-of-lading`, `perrylink`
 

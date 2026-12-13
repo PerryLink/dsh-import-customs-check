@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.10] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-import-customs-check-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool results are this plugin's genuine `import_check` / `import_elements` / `import_export` output on the shipped `samples/quickstart/input/import-set.json` (8 consistent / 1 mismatch gross_weight_kg, pass=false; 11/12 declaration elements with 装货港 missing; 9-row field CSV). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors, assertions and sha256. README version lines (zh / en / es / pt / hi) synced to 0.2.10 (the Spanish / Portuguese / Hindi versions previously still read 0.2.1). Generated banner/flow/demo images stay in docs/assets. No code/API change.
+
 ## [0.2.9] - 2026-12-13
 
 ### Fixed
