@@ -161,6 +161,8 @@ node samples/quickstart/run.mjs --check
 
 ![Saída real no terminal do quickstart do dsh-import-customs-check](https://raw.githubusercontent.com/PerryLink/dsh-import-customs-check/main/docs/assets/dsh-import-customs-check-demo.gif)
 
+*Mockup ilustrativo: quadros renderizados a partir da saída real do comando; não é uma captura de tela.*
+
 *A versão animada da mesma execução.*
 
 O exemplo é um embarque sintético. O peso bruto é deliberadamente `2450.50` na declaração e `2450.00` nos outros três documentos (um `mismatch`); o código HS é `8471.30.00` na fatura e `84713000` na declaração, que normaliza para o mesmo valor (formatação não é divergência); a declaração omite de propósito `port_of_loading` para demonstrar um elemento ausente. `samples/quickstart/expected/result.json` é a saída real de `node samples/quickstart/run.mjs --json`, não escrita à mão; o log bruto está em [`docs/assets/quickstart.log`](docs/assets/quickstart.log).
