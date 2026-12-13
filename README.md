@@ -322,7 +322,7 @@ node samples/quickstart/run.mjs --check
 
 ## 生态与质量
 
-- [npm 包页](https://www.npmjs.com/package/dsh-import-customs-check)（已发布 `0.2.1`，含 README 与 tarball）
+- [npm 包页](https://www.npmjs.com/package/dsh-import-customs-check)（npm registry latest=0.2.2，截至 2026-12-14；本地版本 0.2.10 已发布 GitHub Release，待 npm 通道恢复后跟进；含 README 与 tarball）
 - [领域索引](https://perrylink.github.io/dsh-plugins/)（PerryLink 插件目录，含本插件条目）
 - [CI 工作流](https://github.com/PerryLink/dsh-import-customs-check/actions/workflows/ci.yml)（`ci.yml` 真实运行记录）
 

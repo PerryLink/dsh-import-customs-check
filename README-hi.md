@@ -329,7 +329,7 @@ node samples/quickstart/run.mjs --check
 
 ## पारिस्थितिकी और गुणवत्ता
 
-- [npm पैकेज](https://www.npmjs.com/package/dsh-import-customs-check) (`0.2.1` प्रकाशित, README और tarball के साथ)
+- [npm पैकेज](https://www.npmjs.com/package/dsh-import-customs-check) (npm registry latest=0.2.2, 2026-12-14 तक; स्थानीय संस्करण 0.2.10 GitHub Release के रूप में प्रकाशित है, npm चैनल बहाल होने पर आगे बढ़ाया जाएगा; README और tarball के साथ)
 - [डोमेन इंडेक्स](https://perrylink.github.io/dsh-plugins/) (PerryLink प्लगइन कैटलॉग, इसमें यह प्लगइन भी है)
 - [CI वर्कफ़्लो](https://github.com/PerryLink/dsh-import-customs-check/actions/workflows/ci.yml) (`ci.yml` का वास्तविक रन इतिहास)
 

@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Docs: the five-language README npm package link no longer claims `0.2.1` was published; it now states npm registry latest=0.2.2 (as of 2026-12-14) and local version 0.2.10 published as a GitHub Release, npm channel follow-up pending. No code/API change.
+
 ## [0.2.10] - 2026-12-13
 
 ### Changed

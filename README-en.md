@@ -337,7 +337,7 @@ Public/synthetic fixtures live in `samples/quickstart/`; `ACCEPTANCE.csv` record
 
 ## Ecosystem & quality
 
-- [npm package](https://www.npmjs.com/package/dsh-import-customs-check) (`0.2.1` published, with README and tarball)
+- [npm package](https://www.npmjs.com/package/dsh-import-customs-check) (npm registry latest=0.2.2 as of 2026-12-14; local version 0.2.10 is published as a GitHub Release, npm channel follow-up pending; with README and tarball)
 - [Domain index](https://perrylink.github.io/dsh-plugins/) (PerryLink plugin catalog, includes this plugin)
 - [CI workflow](https://github.com/PerryLink/dsh-import-customs-check/actions/workflows/ci.yml) (real run history for `ci.yml`)
 
