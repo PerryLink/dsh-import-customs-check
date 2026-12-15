@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
 import path from 'node:path'
+import { toCsv } from '../lib/core/csv.js'
 import { exec, makeTemp, sample, toolMap } from './helpers/fixtures.mjs'
 
 const sha256 = (value) => createHash('sha256').update(value).digest('hex')
@@ -70,4 +71,10 @@ test('import_export rejects traversal and absolute filenames', async (t) => {
       filename,
     )
   }
+})
+
+test('toCsv neutralizes formula prefixes but keeps plain numbers', () => {
+  assert.equal(toCsv([['=1+1']]), "'=1+1\n")
+  assert.equal(toCsv([['@cmd']]), "'@cmd\n")
+  assert.equal(toCsv([['-1.5']]), '-1.5\n')
 })

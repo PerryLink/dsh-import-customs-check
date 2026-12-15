@@ -2,12 +2,16 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
 import { checkDocuments } from '../lib/core/check.js'
-import { parseDocumentSet } from '../lib/core/set.js'
+import { lookupValue, parseDocumentSet } from '../lib/core/set.js'
 import { documentSet, sample } from './helpers/fixtures.mjs'
 
 async function sampleResult() {
   return checkDocuments(parseDocumentSet(await readFile(sample, 'utf8')))
 }
+
+test('alias lookup skips an empty placeholder and finds the filled alias', () => {
+  assert.equal(lookupValue({ invoice_no: '', '发票号': 'INV-1' }, ['invoice_no', '发票号']), 'INV-1')
+})
 
 test('the bundled set has one weight mismatch and eight consistent fields', async () => {
   const result = await sampleResult()

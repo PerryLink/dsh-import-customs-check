@@ -110,7 +110,11 @@ export function lookupValue(document: Record<string, unknown>, aliases: readonly
   }
   for (const alias of aliases) {
     const normalized = normalizeKey(alias)
-    if (entries.has(normalized)) return entries.get(normalized)
+    if (!entries.has(normalized)) continue
+    const value = entries.get(normalized)
+    if (value === undefined || value === null) continue
+    if (typeof value === 'string' && value.trim() === '') continue
+    return value
   }
   return undefined
 }

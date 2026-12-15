@@ -17,10 +17,10 @@
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1--rc.3%20%3C0.4.0-4B67B4?style=flat-square&labelColor=2B3245)](#兼容性)
+[![DSH](https://img.shields.io/badge/DSH-%3E%3D0.2.1--rc.3%20%3C0.4.0%20%7C%7C%20%3E%3D0.2.3--0%20%3C0.3.0--0-4B67B4?style=flat-square&labelColor=2B3245)](#兼容性)
 [![npm](https://img.shields.io/npm/v/dsh-import-customs-check?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-import-customs-check)
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-import-customs-check/ci.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-import-customs-check/actions/workflows/ci.yml)
-[![Node](https://img.shields.io/badge/node-%3E%3D24.9%20%3C25-339933?style=flat-square&labelColor=2B3245)](#兼容性)
+[![Node](https://img.shields.io/badge/node-%3E%3D24.9.0%20%3C25-339933?style=flat-square&labelColor=2B3245)](#兼容性)
 
 [![Stars](https://img.shields.io/github/stars/PerryLink/dsh-import-customs-check?style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-import-customs-check/stargazers)
 [![npm downloads](https://img.shields.io/npm/dm/dsh-import-customs-check?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-import-customs-check)
@@ -302,7 +302,7 @@ node samples/quickstart/run.mjs --check
 - **不联网、不调用模型、不上传。** 四份单证、9 个字段与 12 项要素全部在本机解析和比较；没有远端服务、没有模型费用。
 - **导出路径受控。** 导出目录固定，文件名只允许 `[A-Za-z0-9._-]`，拒绝路径分隔符、`..`、空格、中文与超长文件名。
 - **失败关闭。** 缺单证、JSON 损坏、单证不是对象、路径不可读都直接报 `E_IMPORT_*`，不会用部分数据猜结果，也不会写半份 CSV。
-- **CSV 注入边界。** 导出只做 RFC 4180 引号转义，不清理 Excel 公式前缀（以 `= + - @` 开头的单元格）；不要把来源不明的 CSV 直接用 Excel 打开。
+- 导出 CSV 在对逗号、引号、换行做 RFC 4180 转义的同时，会对以 `=`、`+`、`-`、`@`、制表/回车/换行开头的公式形态文本加 `'` 前缀（普通数字保持不变）。
 - **输入是整理好的 JSON**：不读 PDF、扫描件、图片或 Excel，不做 OCR，也不解析报关单 XML/单一窗口报文。
 - 只核对 9 个表头字段和 12 项表头要素：不做商品行、SKU、数量、单价、原产地规则、归类、完税价格或监管证件判断。
 - 不做语义映射：`CN` 与 `China`、`USD` 与 `US$` 会被当作不同值；请统一写法。
@@ -315,7 +315,7 @@ node samples/quickstart/run.mjs --check
 
 | 维度 | 状态 |
 |---|---|
-| Harness | `dsh >=0.2.1-rc.3 <0.4.0` |
+| Harness | `dsh >=0.2.1-rc.3 <0.4.0 \|\| >=0.2.3-0 <0.3.0-0` |
 | Node | `>=24.9.0 <25` |
 | 平台 | 全平台；仅本地文件 |
 | 数据 | 不联网、不调用模型、不上传 |
