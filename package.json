@@ -29,7 +29,8 @@
     "samples",
     "TROUBLESHOOTING.md",
     "screenshots.json",
-    "locale/*.json"
+    "locale/*.json",
+    "docs/*.md"
   ],
   "dsh": {
     "manifestVersion": 1,
