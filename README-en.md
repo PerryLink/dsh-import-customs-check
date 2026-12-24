@@ -5,7 +5,7 @@
 [中文](README.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Deprecated compatibility package (offline local)
+DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Deprecated compatibility package (offline local)
 <!-- automd:compat -->
 
 > **DEPRECATED (2026-12-06)**: Retained for backwards compatibility only; new users should switch to [dsh-customs-doc-check](https://github.com/PerryLink/dsh-customs-doc-check). Hidden from default plugin listings.
@@ -80,7 +80,7 @@ This plugin defines no plugin-level Config keys; all options are passed via tool
 
 ## Compatibility
 
-- **Host & Runtime**: DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0`, Node.js `>=24.9.0 <25`, and `pnpm@11.28.5`.
+- **Host & Runtime**: DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0`, Node.js `>=24.9.0 <25`, and `pnpm@11.28.5`.
 - **History**: See [CHANGELOG.md](CHANGELOG.md).
 
 ## Extensions & Advanced Usage
