@@ -5,7 +5,7 @@
 [中文](README.md) · [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · Deprecated compatibility package (offline local)
+DeepSeek Harness `>=0.3.0-rc.4 <0.5.0-0` · Node `>=24.9.0 <25` · Deprecated compatibility package (offline local)
 <!-- automd:compat -->
 
 > **अप्रचलित (2026-12-06)**: केवल बैकवर्ड संगतता के लिए रखा गया है; नए उपयोगकर्ताओं को [dsh-customs-doc-check](https://github.com/PerryLink/dsh-customs-doc-check) पर स्विच करना चाहिए। डिफ़ॉल्ट प्लगइन सूचियों से छिपा हुआ।
@@ -80,7 +80,7 @@ node samples/quickstart/run.mjs --check
 
 ## संगतता
 
-- **होस्ट और रनटाइम**: DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0`, Node.js `>=24.9.0 <25`, और `pnpm@11.28.5`।
+- **होस्ट और रनटाइम**: DeepSeek Harness `>=0.3.0-rc.4 <0.5.0-0`, Node.js `>=24.9.0 <25`, और `pnpm@11.28.5`।
 - **इतिहास**: [CHANGELOG.md](CHANGELOG.md) देखें।
 
 ## एक्सटेंशन और उन्नत उपयोग
