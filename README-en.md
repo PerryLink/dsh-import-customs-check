@@ -40,6 +40,8 @@ dsh plugin --profile <name> add github:PerryLink/dsh-import-customs-check
 
 ```sh
 dsh --profile <name> --dump-config | grep 'dsh-import-customs-check'
+# Windows PowerShell
+dsh --profile <name> --dump-config | Select-String 'dsh-import-customs-check'
 node samples/quickstart/run.mjs --check
 ```
 

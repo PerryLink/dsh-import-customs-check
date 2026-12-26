@@ -40,8 +40,12 @@ dsh plugin --profile <name> add github:PerryLink/dsh-import-customs-check
 
 ```sh
 dsh --profile <name> --dump-config | grep 'dsh-import-customs-check'
+# Windows PowerShell
+dsh --profile <name> --dump-config | Select-String 'dsh-import-customs-check'
 node samples/quickstart/run.mjs --check
 ```
+
+> **装完后第一句试试**：「我有一套进口单证（发票、装箱单、提单、报关单），帮我核对 9 个字段是否一致，再看报关单 12 项要素缺什么。」
 
 卸载请执行 `dsh plugin --profile <name> remove dsh-import-customs-check`。
 
