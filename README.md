@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 已弃用兼容包（纯本地离线）
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 已弃用兼容包（纯本地离线）
 <!-- automd:compat -->
 
 > **DEPRECATED / 已弃用（2026-12-06）**：本包保留仅为兼容；新用户请改用 [dsh-customs-doc-check](https://github.com/PerryLink/dsh-customs-doc-check)。本包已从插件列表默认隐藏。
@@ -49,6 +49,11 @@ node samples/quickstart/run.mjs --check
 
 卸载请执行 `dsh plugin --profile <name> remove dsh-import-customs-check`。
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **四单证 9 字段交叉核对（`import_check`）**：按 `consistent`、`mismatch`、`single_source`、`not_provided` 四态输出逐字段对照表，`pass = mismatch === 0`；传入 `strict: true` 时遇任意 `mismatch` 抛出 `E_IMPORT_FIELD_MISMATCH`。
@@ -84,7 +89,7 @@ node samples/quickstart/run.mjs --check
 
 ## 兼容性
 
-- **宿主与运行时**：DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0`、Node.js `>=24.9.0 <25`、包管理器 `pnpm@11.28.5`。
+- **宿主与运行时**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`、Node.js `>=24.9.0 <25`、包管理器 `pnpm@11.28.5`。
 - **变更记录**：版本演进与兼容调整见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 扩展与进阶
