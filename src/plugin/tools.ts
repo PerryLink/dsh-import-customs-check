@@ -26,7 +26,7 @@ export function createTools(deps: ToolDeps) {
   const check = defineTool({
     name: 'import_check',
     description:
-      'Cross-check 9 header fields (invoice_no, contract_no, packages, gross_weight_kg, net_weight_kg, amount, currency, hs_code, origin_country) across a local JSON document set containing invoice, packing_list, bill_of_lading and customs_declaration. Returns a per-field consistent/mismatch table; strict=true raises E_IMPORT_FIELD_MISMATCH. Read-only.',
+      'Cross-check 9 header fields (invoice_no, contract_no, packages, gross_weight_kg, net_weight_kg, amount, currency, hs_code, origin_country) across a local JSON document set containing invoice…',
     parameters: {
       path: { type: 'string', required: true },
       strict: { type: 'boolean' },
@@ -106,6 +106,7 @@ export function createTools(deps: ToolDeps) {
           `Import check ${value.shipment_id}: ${value.summary.consistent} consistent, ${value.summary.mismatch} mismatch${value.mismatch_fields.length ? ` (${value.mismatch_fields.join(', ')})` : ''}, pass=${value.pass}`,
         ),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const result = checkDocuments(await load(args.path))
       if (args.strict && !result.pass) {
@@ -153,6 +154,7 @@ export function createTools(deps: ToolDeps) {
           `Import elements: ${value.present}/${value.total} present${value.missing.length ? `, missing ${value.missing.map((item) => item.label).join('、')}` : ''}`,
         ),
     },
+    isConcurrencySafe: () => true,
     async execute(args) {
       const set = await load(args.path)
       return checkElements(set.documents.customs_declaration)

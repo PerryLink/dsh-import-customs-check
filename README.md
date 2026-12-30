@@ -5,8 +5,8 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · 已弃用兼容包（纯本地离线）
-<!-- automd:compat -->
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式） · Node `^24.22.3 || >=26.13.1` · 已弃用兼容包（纯本地离线）
+<!-- /automd:compat -->
 
 > **DEPRECATED / 已弃用（2026-12-06）**：本包保留仅为兼容；新用户请改用 [dsh-customs-doc-check](https://github.com/PerryLink/dsh-customs-doc-check)。本包已从插件列表默认隐藏。
 
@@ -89,7 +89,7 @@ node samples/quickstart/run.mjs --check
 
 ## 兼容性
 
-- **宿主与运行时**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`、Node.js `>=24.9.0 <25 || >=26.13.1`、包管理器 `pnpm@11.28.5`。
+- **宿主与运行时**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`（已适配 `0.4.1-alpha.1` PTC 默认模式）、Node.js `^24.22.3 || >=26.13.1`、包管理器 `pnpm@11.28.5`。
 - **变更记录**：版本演进与兼容调整见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 扩展与进阶
@@ -123,3 +123,4 @@ pnpm run check
 `pnpm run check` 依次执行代码规范检查（`lint`）、类型检查、单元测试与发布门禁（`gate`）。本项目采用 [Apache-2.0](LICENSE) 许可证。
 
 <!-- automd:footer -->
+<!-- /automd:footer -->
