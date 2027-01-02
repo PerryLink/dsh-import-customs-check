@@ -2,11 +2,11 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 
-[中文](README.md) · [English](README-en.md)
+[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Deprecated compatibility package (offline local)
-<!-- automd:compat -->
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` (`0.4.1-alpha.1` PTC डिफ़ॉल्ट मोड के अनुकूल) · Node `^24.22.3 || >=26.13.1` · अप्रचलित संगतता पैकेज (स्थानीय ऑफ़लाइन)
+<!-- /automd:compat -->
 
 > **अप्रचलित (2026-12-06)**: केवल बैकवर्ड संगतता के लिए रखा गया है; नए उपयोगकर्ताओं को [dsh-customs-doc-check](https://github.com/PerryLink/dsh-customs-doc-check) पर स्विच करना चाहिए। डिफ़ॉल्ट प्लगइन सूचियों से छिपा हुआ।
 
@@ -82,7 +82,7 @@ node samples/quickstart/run.mjs --check
 
 ## संगतता
 
-- **होस्ट और रनटाइम**: DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`, Node.js `>=24.9.0 <25 || >=26.13.1`, और `pnpm@11.28.5`।
+- **होस्ट और रनटाइम**: DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` (`0.4.1-alpha.1` PTC डिफ़ॉल्ट मोड के अनुकूल), Node.js `^24.22.3 || >=26.13.1`, और `pnpm@11.28.5`।
 - **इतिहास**: [CHANGELOG.md](CHANGELOG.md) देखें।
 
 ## एक्सटेंशन और उन्नत उपयोग

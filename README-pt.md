@@ -2,11 +2,11 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 
-[中文](README.md) · [English](README-en.md)
+[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Deprecated compatibility package (offline local)
-<!-- automd:compat -->
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` (adaptado ao modo padrão PTC `0.4.1-alpha.1`) · Node `^24.22.3 || >=26.13.1` · Pacote de compatibilidade descontinuado (local offline)
+<!-- /automd:compat -->
 
 > **DESCONTINUADO (2026-12-06)**: Mantido apenas para compatibilidade retroativa; novos usuários devem migrar para [dsh-customs-doc-check](https://github.com/PerryLink/dsh-customs-doc-check). Oculto das listagens padrão de plugins.
 
@@ -82,7 +82,7 @@ Este plugin não define chaves Config em nível de plugin; todas as opções sã
 
 ## Compatibilidade
 
-- **Host e runtime**: DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`, Node.js `>=24.9.0 <25 || >=26.13.1` e `pnpm@11.28.5`.
+- **Host e runtime**: DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` (adaptado ao modo padrão PTC `0.4.1-alpha.1`), Node.js `^24.22.3 || >=26.13.1` e `pnpm@11.28.5`.
 - **Histórico**: Veja [CHANGELOG.md](CHANGELOG.md).
 
 ## Extensões e uso avançado
